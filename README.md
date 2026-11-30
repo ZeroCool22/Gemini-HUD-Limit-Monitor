@@ -1,5 +1,7 @@
 # Gemini Web — HUD de límites de uso
 
+<img width="1919" height="1079" alt="Screenshot_24" src="https://github.com/user-attachments/assets/1788050a-2faa-4a73-b4ba-acc924ae1efc" />
+
 Userscript para **Violentmonkey / Tampermonkey** que muestra un overlay flotante siempre visible en `gemini.google.com` con el consumo de tu plan (**límite de 5 horas** y **límite semanal**), sin tener que abrir manualmente `gemini.google.com/usage`.
 
 ---
