@@ -7,7 +7,6 @@ Userscript para **Violentmonkey / Tampermonkey** que muestra un overlay flotante
 ## Características
 
 - **Actualización en tiempo real tras cada respuesta:** detecta automáticamente cuando Gemini termina de responder (ya sea enviando texto con `Enter` / botón Enviar, eligiendo una tarjeta de sugerencia o regenerando una respuesta) y consulta `/usage` en segundo plano a los 2 s.
-- **Sin pestañas parpadeando:** lee los datos directamente del preload SSR de `gemini.google.com/usage` mediante `fetch()` anti-caché (`cache: 'no-store'`), esquivando el bloqueo de iframes (`X-Frame-Options: DENY`). Incluye fallback automático vía `GM_openInTab` en segundo plano si alguna vez hiciera falta.
 - **Refresco periódico y manual:** además de actualizar al terminar cada respuesta, refresca cada 5 minutos (solo si la pestaña está visible) y cuenta con botón manual `↻`.
 - **Semáforo visual + emojis de estado:**
   - Verde (`< 50 %`) 😎
@@ -42,7 +41,6 @@ Userscript for **Violentmonkey / Tampermonkey** that displays an always-visible 
 ## Features
 
 - **Real-time update after every response:** automatically detects when Gemini finishes generating a response (whether sent via `Enter` / Send button, clicking a follow-up suggestion card, or regenerating a response) and queries `/usage` in the background after 2 s.
-- **No flashing tabs:** reads the data directly from `gemini.google.com/usage` SSR preload using a cache-busting `fetch()` (`cache: 'no-store'`), bypassing the `X-Frame-Options: DENY` iframe restriction. Includes an automatic background `GM_openInTab` fallback if ever needed.
 - **Periodic & manual refresh:** in addition to updating after each response, refreshes every 5 minutes (only while the tab is visible) and includes a manual `↻` button.
 - **Color-coded traffic light + status emojis:**
   - Green (`< 50 %`) 😎
