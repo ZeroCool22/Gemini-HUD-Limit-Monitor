@@ -29,7 +29,7 @@ Userscript para **Violentmonkey / Tampermonkey** que muestra un overlay flotante
 ## Instalación
 
 1. Instalá [Violentmonkey](https://violentmonkey.github.io/) o [Tampermonkey](https://www.tampermonkey.net/) en tu navegador.
-2. Instalá `Gemini-Quota-HUD.user.js` desde Greasy Fork o abriendo el archivo raw en GitHub.
+2. Instalá `Gemini-Quota-HUD.user.js` desde [Greasyfork](https://greasyfork.org/es/scripts/608166-gemini-hud-limit-monitor) o abriendo el archivo raw en GitHub.
 3. Entrá a [gemini.google.com](https://gemini.google.com/) y listo.
 
 ---
@@ -63,5 +63,5 @@ Userscript for **Violentmonkey / Tampermonkey** that displays an always-visible 
 ## Installation
 
 1. Install [Violentmonkey](https://violentmonkey.github.io/) or [Tampermonkey](https://www.tampermonkey.net/) in your browser.
-2. Install `Gemini-Quota-HUD.user.js` from Greasy Fork or by opening the raw file on GitHub.
+2. Install `Gemini-Quota-HUD.user.js` from [Greasyfork](https://greasyfork.org/es/scripts/608166-gemini-hud-limit-monitor) or by opening the raw file on GitHub.
 3. Open [gemini.google.com](https://gemini.google.com/) and you're good to go.
