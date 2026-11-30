@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Gemini-HUD-Limit-Monitor
+// @name         Gemini HUD Limit Monitor
 // @namespace    gemini-quota-hud
 // @version      1.0
 // @description  Muestra siempre visible el uso de tu plan Gemini (Uso actual %, Límite semanal %, restablecimientos) sin abrir el panel de /usage. Lee el preload SSR directo de /usage con fetch() silencioso al enviar mensajes, al pulsar ↻ y cada 5 min.
